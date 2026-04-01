@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM </title>
+  <style>
+    h1 {
+      color: rgb(2, 72, 221);
+    }
+
+    #food-title {
+      color: rgba(232, 180, 70, 0.94);
+      /*background-color: lightgreen;*/
+      /* margin-left : 20px ; */
+      /* marginLeft*/
+    }
+
+    .bold {
+      font-weight: 800;
+    }
+
+    .bg-red {
+      background-color: red;
+    }
+
+    .big {
+      font-size: 3em;
+    }
+
+    .food .foreign {
+      font-weight: 800;
+    }
+  </style>
+
+  <link rel="stylesheet" href="style/style.css">
+
+</head>
+
+<body>
+  <header>
+    <h1> this is my header no banner</h1>
+
+  <main id=" main-container">
+    <section id="dhaka" class="songs">
+      <h1>Welcome to my dom </h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur <span>oli goli</span>adipisicing elit. <span>Libero</span> optio.
+      </p>
+      <h1>assod sjf dio <span>some text</span></h1>
+      <ul>
+        <li>shafayet</li>
+        <li> Bonobash</li>
+        <li id="band" class=""> jalali set </li>
+        <li class=" international">us uk </li>
+        <li> Dom De re </li>
+
+      </ul>
+      <section class="food">
+        <h1 id="food-title">Foods i love </h1>
+        <ul>
+          <li>Rice</li>
+          <li>Potato</li>
+          <li>Fish</li>
+          <li>Lentils</li>
+          <li class="foreign">Burger</li>
+          <li class="foreign"> Pizza</li>
+          <li class="foreign">pasta</li>
+        </ul>
+      </section>
+    </section>
+    <section id="Players-container">
+      <h1> Players</h1>
+      <ul id=" Player-list">
+        <li>Messi</li>
+        <li>pele</li>
+        <li>Ronaldo</li>
+        <li>Embape</li>
+        <li>Chele</li>
+      </ul>
+    </section>
+
+  </main>
+  <script>
+
+    //console.log('document Object Model');
+
+    const student = {
+      name: 'abul ',
+      id: 123,
+      study: function (subject) {
+        console.log('studying subject :', subject)
+      }
+    }
+
+
+    // document.getElementsByTagName
+
+    const liCollection = document.getElementsByTagName('li');
+    console.log(liCollection)
+    for (const li of liCollection) {
+      //console.log(li.innerText)
+    }
+
+    // all h1 tag 
+
+    const allHeadings = document.getElementsByClassName('h1')
+    for (const heading of allHeadings) {
+      //console.log(heading.innerText)
+    }
+
+    //get by id 
+
+    const foodTitleH1 = document.getElementById('food-title')
+    console.log(foodTitleH1.innerHTML)
+
+    foodTitleH1.innerText = 'Foods I loved to eat'
+
+    const bandElement = document.getElementById('band');
+    bandElement.innerText = 'jalali sleeping'
+
+    // get elements by class name 
+
+    const foreignElement = document.getElementsByClassName('foreign')
+    console.log(foreignElement)
+
+    for (const element of foreignElement) {
+      console.log(Element.innerText)
+    }
+
+    //query selector all
+
+    const spanElements = document.querySelectorAll('# dhaka p span');
+    for (const span of spanElements) {
+      console.log('span.innerText')
+    }
+
+  </script>
+<script src="js/cssinJs.js"></script>
+
+<script src="js/child.js"></script>
+<script src="js/append.js"></script>
+  <script src="js/hello.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!---
+
+
+NodeList কী?
+
+NodeList হলো DOM এর নোডগুলোর একটি লিস্ট (node মানে element, text, comment—সবই হতে পারে)
+
+👉 উদাহরণ:
+
+document.querySelectorAll("p")
+
+
+HTMLCollection কী?
+
+HTMLCollection হলো শুধুমাত্র HTML element-এর লিস্ট
+
+👉 উদাহরণ:
+
+document.getElementsByClassName("box")
+
+
+🎯 ছোট উদাহরণ:
+let list1 = document.querySelectorAll("div"); // NodeList
+let list2 = document.getElementsByTagName("div"); // HTMLCollection
+----->
